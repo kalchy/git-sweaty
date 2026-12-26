@@ -29731,5 +29731,49 @@
     "start_date_local": "2026-12-24T08:55:34Z",
     "type": "WalkHike",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 2189.3,
+    "elevation_gain": 0.0,
+    "id": 21466625760,
+    "moving_time": 1774.0,
+    "raw_type": "Run",
+    "start_date_local": "2026-12-25T15:01:34Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 1559.2,
+    "elevation_gain": 0.0,
+    "id": 21466638195,
+    "moving_time": 1800.0,
+    "raw_type": "Run",
+    "start_date_local": "2026-12-25T15:04:16Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 2515.0,
+    "elevation_gain": 0.0,
+    "id": 21475708311,
+    "moving_time": 1790.0,
+    "raw_type": "Run",
+    "start_date_local": "2026-12-26T10:57:17Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 1842.8,
+    "elevation_gain": 0.0,
+    "id": 21476010684,
+    "moving_time": 3600.0,
+    "raw_type": "Run",
+    "start_date_local": "2026-12-26T10:57:02Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
