@@ -18990,6 +18990,13 @@
       "subtype": "Walk",
       "type": "WalkHike",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 16,
+      "subtype": "Walk",
+      "type": "WalkHike",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -40060,12 +40067,13 @@
         },
         "2026-12-31": {
           "activity_ids": [
-            21535945372
+            21535945372,
+            21539380205
           ],
-          "count": 1,
-          "distance": 2477.3,
-          "elevation_gain": 17.0,
-          "moving_time": 2152.0
+          "count": 2,
+          "distance": 4404.5,
+          "elevation_gain": 27.0,
+          "moving_time": 4176.0
         }
       },
       "WeightTraining": {
@@ -40171,7 +40179,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T21:07:14.937351+00:00",
+  "generated_at": "2027-01-01T21:30:22.511693+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "GymCardio": {
@@ -40237,6 +40245,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
